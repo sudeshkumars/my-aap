@@ -1,0 +1,6 @@
+{
+  "name": "Krewtide",
+  "description": "Find your crew for local sports, outdoor rides, photo walks, and social plans across Kochi & Ernakulam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

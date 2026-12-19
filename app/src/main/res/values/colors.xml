@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="krewtide_navy">#FF0F1C36</color>
+    <color name="krewtide_lime">#FFB8F226</color>
+    <color name="krewtide_cream">#FFFAF8F4</color>
+    <color name="krewtide_orange">#FFF26B3A</color>
+    <color name="krewtide_dark_bg">#FF131412</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

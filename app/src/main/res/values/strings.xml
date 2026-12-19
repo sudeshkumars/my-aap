@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Krewtide</string>
+    <string name="brand_wordmark">KREWTIDE</string>
+    <string name="brand_tagline">Find your crew. Make it happen.</string>
+    <string name="brand_location_badge">Now live in Kochi &amp; Ernakulam</string>
+    <string name="footer_caption">Kochi · Ernakulam · Community Activity Platform</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_crew">My Crew</string>
+    <string name="nav_messages">Messages</string>
+    <string name="nav_create">Create Activity</string>
+    <string name="nav_notifications">Notifications</string>
+    <string name="nav_profile">Your profile</string>
+    <string name="nav_back">Back</string>
+
+    <string name="action_sign_up">Sign Up</string>
+    <string name="action_explore">Explore</string>
+    <string name="action_find_crew">Find Crew</string>
+    <string name="action_explore_activities">Explore Activities</string>
+    <string name="action_open_member_home">Open Member Home</string>
+    <string name="action_view_featured">View Featured</string>
+    <string name="action_browse_all">Browse All Activities</string>
+    <string name="action_view_details">View Details</string>
+    <string name="action_check_status">Check Status</string>
+    <string name="action_save_activity">Save Activity</string>
+    <string name="action_saved">Saved</string>
+    <string name="action_request_join">Request to Join</string>
+    <string name="action_withdraw_request">Request Sent · Withdraw</string>
+    <string name="action_send">Send</string>
+    <string name="action_mark_all_read">Mark all read</string>
+    <string name="action_accept_crew">Accept to Crew</string>
+    <string name="action_decline">Decline</string>
+    <string name="action_publish">Publish Activity</string>
+    <string name="action_sign_out">Sign Out</string>
+</resources>

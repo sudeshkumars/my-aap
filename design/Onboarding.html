@@ -1,0 +1,307 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to Krewtide — Onboarding</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ef306879c5ff1603===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'electric-lime': '#B8F226',
+        'on-electric-lime': '#141F00',
+        'electric-lime-soft': '#ECFAC2',
+        'on-electric-lime-soft': '#253500',
+        'category-orange': '#F26B3A',
+        'on-category-orange': '#2D2D2D',
+        'category-orange-soft': '#FFEDE8',
+        'on-category-orange-soft': '#832700',
+        'success': '#1B6E3A',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'light-primary': '#0F1C36',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#24304B',
+        'light-on-primary-container': '#EDF0FF',
+        'light-secondary': '#4B6700',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D7FF82',
+        'light-on-secondary-container': '#253500',
+        'light-tertiary': '#A93705',
+        'light-on-tertiary': '#FFFFFF',
+        'light-background': '#FAF8F4',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FAF8F4',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3EF',
+        'light-surface-container': '#EFEEEA',
+        'light-surface-container-high': '#EAE8E4',
+        'light-surface-container-highest': '#E4E2DE',
+        'light-on-surface-variant': '#45464D',
+        'light-outline': '#75777E',
+        'light-outline-variant': '#C5C6CE',
+        'dark-primary': '#BAC6E8',
+        'dark-on-primary': '#0E1B35',
+        'dark-primary-container': '#24304B',
+        'dark-on-primary-container': '#D9E2FF',
+        'dark-secondary': '#C1FB31',
+        'dark-on-secondary': '#141F00',
+        'dark-secondary-container': '#384E00',
+        'dark-on-secondary-container': '#D7FF82',
+        'dark-tertiary': '#FF8B63',
+        'dark-on-tertiary': '#390C00',
+        'dark-background': '#131412',
+        'dark-on-background': '#E4E2DE',
+        'dark-surface': '#131412',
+        'dark-on-surface': '#E4E2DE',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#343532',
+        'dark-on-surface-variant': '#C5C6CE',
+        'dark-outline': '#8F9098',
+        'dark-outline-variant': '#45464D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Sans"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Mulish"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-screen flex flex-col">
+
+  <!-- Onboarding Top Bar -->
+  <header class="border-b border-light-outline-variant bg-light-surface">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="../landing-page/LandingPage.html" class="flex items-center gap-2 rounded-md">
+        <span class="w-8 h-8 rounded-md bg-light-primary text-electric-lime flex items-center justify-center font-display text-title-md">K</span>
+        <span class="font-display text-title-lg text-light-primary tracking-tight">KREWTIDE</span>
+      </a>
+
+      <div class="flex items-center gap-4">
+        <span id="onb-step-label" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">Step 1 of 4</span>
+        <a href="../home-dashboard/HomeDashboard.html" class="font-label text-label-md text-light-primary hover:underline">Skip to Home</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-2xl w-full mx-auto px-4 sm:px-6 py-12 flex flex-col justify-center gap-8">
+
+    <!-- Step 1: Welcome & Sign In / Sign Up -->
+    <section id="onb-1" class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-6 sm:p-10 flex flex-col gap-6">
+      <div>
+        <span class="inline-block px-3 py-1 rounded-full bg-electric-lime-soft text-on-electric-lime-soft font-label text-label-sm mb-3">Welcome to Krewtide</span>
+        <h1 class="font-display text-display-md-mobile lg:text-display-md text-light-primary">Find your crew. Make it happen.</h1>
+        <p class="font-body text-body-md text-light-on-surface-variant mt-2">Join local sports, outdoor rides, and social plans across Kochi &amp; Ernakulam.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <button type="button" onclick="nextOnb(2)" class="flex items-center justify-center gap-2.5 px-5 py-3 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">account_circle</span>
+          <span>Continue with Google</span>
+        </button>
+        <button type="button" onclick="nextOnb(2)" class="flex items-center justify-center gap-2.5 px-5 py-3 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">phone_iphone</span>
+          <span>Continue with Phone</span>
+        </button>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <div class="h-px flex-1 bg-light-outline-variant"></div>
+        <span class="font-label text-label-sm text-light-on-surface-variant">or use email</span>
+        <div class="h-px flex-1 bg-light-outline-variant"></div>
+      </div>
+
+      <div class="flex flex-col gap-4">
+        <div class="flex flex-col gap-1.5">
+          <label for="onb-email" class="font-label text-label-md text-light-primary">Email address</label>
+          <input id="onb-email" type="email" value="meera.nair@kochi.in" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-4 py-3 text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+        </div>
+        <button type="button" onclick="nextOnb(2)" class="w-full py-3.5 rounded-full bg-electric-lime text-on-electric-lime font-label text-label-lg hover:bg-light-secondary-container transition-colors duration-state-change">
+          Get Started
+        </button>
+      </div>
+    </section>
+
+    <!-- Step 2: Interests Selection -->
+    <section id="onb-2" hidden class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-6 sm:p-10 flex flex-col gap-6">
+      <div>
+        <h2 class="font-headline text-headline-md text-light-primary">What do you want to do?</h2>
+        <p class="font-body text-body-md text-light-on-surface-variant mt-1">Pick 3 or more interests so we can match you with nearby crews.</p>
+      </div>
+
+      <div class="flex flex-wrap gap-2.5">
+        <button type="button" onclick="toggleInterest(this)" class="int-pill px-4 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md">Football</button>
+        <button type="button" onclick="toggleInterest(this)" class="int-pill px-4 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md">Badminton</button>
+        <button type="button" onclick="toggleInterest(this)" class="int-pill px-4 py-2.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md">Cycling</button>
+        <button type="button" onclick="toggleInterest(this)" class="int-pill px-4 py-2.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md">Trekking</button>
+        <button type="button" onclick="toggleInterest(this)" class="int-pill px-4 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md">Photography</button>
+        <button type="button" onclick="toggleInterest(this)" class="int-pill px-4 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md">Coffee Meetups</button>
+        <button type="button" onclick="toggleInterest(this)" class="int-pill px-4 py-2.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md">Running</button>
+        <button type="button" onclick="toggleInterest(this)" class="int-pill px-4 py-2.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md">Concerts &amp; Biennale</button>
+        <button type="button" onclick="toggleInterest(this)" class="int-pill px-4 py-2.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md">Coding Clubs</button>
+      </div>
+
+      <div class="flex items-center justify-between pt-4 border-t border-light-outline-variant">
+        <button type="button" onclick="nextOnb(1)" class="px-5 py-2.5 rounded-full border border-light-outline-variant text-light-primary font-label text-label-lg">Back</button>
+        <button type="button" onclick="nextOnb(3)" class="px-6 py-3 rounded-full bg-electric-lime text-on-electric-lime font-label text-label-lg hover:bg-light-secondary-container">Next: Location</button>
+      </div>
+    </section>
+
+    <!-- Step 3: Location Selection -->
+    <section id="onb-3" hidden class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-6 sm:p-10 flex flex-col gap-6">
+      <div>
+        <h2 class="font-headline text-headline-md text-light-primary">Where are you based?</h2>
+        <p class="font-body text-body-md text-light-on-surface-variant mt-1">Choose your primary city and neighbourhood for nearby activity discovery.</p>
+      </div>
+
+      <div class="flex flex-col gap-4">
+        <div class="flex flex-col gap-1.5">
+          <label for="onb-city" class="font-label text-label-md text-light-primary">City</label>
+          <select id="onb-city" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-4 py-3 text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+            <option selected>Kochi · Ernakulam, Kerala</option>
+            <option>Bengaluru, Karnataka</option>
+            <option>Mumbai, Maharashtra</option>
+          </select>
+        </div>
+
+        <div class="flex flex-col gap-1.5">
+          <label for="onb-area" class="font-label text-label-md text-light-primary">Neighbourhood</label>
+          <select id="onb-area" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-4 py-3 text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+            <option selected>Panampilly Nagar</option>
+            <option>Kakkanad / Infopark</option>
+            <option>Fort Kochi</option>
+            <option>Edappally</option>
+            <option>Marine Drive</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-between pt-4 border-t border-light-outline-variant">
+        <button type="button" onclick="nextOnb(2)" class="px-5 py-2.5 rounded-full border border-light-outline-variant text-light-primary font-label text-label-lg">Back</button>
+        <button type="button" onclick="nextOnb(4)" class="px-6 py-3 rounded-full bg-electric-lime text-on-electric-lime font-label text-label-lg hover:bg-light-secondary-container">Next: Profile Setup</button>
+      </div>
+    </section>
+
+    <!-- Step 4: Profile Setup -->
+    <section id="onb-4" hidden class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-6 sm:p-10 flex flex-col gap-6">
+      <div>
+        <h2 class="font-headline text-headline-md text-light-primary">Set up your member card</h2>
+        <p class="font-body text-body-md text-light-on-surface-variant mt-1">Hosts see your name and short bio when you request to join an activity.</p>
+      </div>
+
+      <div class="flex items-center gap-4">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBXJytDFb5OYZebvyoSZz4ZV1MfctMbAn8uSbKqn0Ptv3q7zUIFa9ghtV7Ljv3SH87Z3sLUE_7BPJ8ffLfCv7xHJ42N3xUM08HNGdkqLGcV_muscaaKwnRfxUKiQAx3pk8kCn8yfEa7TdZY-SgC3X5TWHwDU0mPUbfCnVYzAZaRSRHeTuVPOmC1jbyJi9a0SXM-4ydFC4B4kaw1XXUQL9SrabdGmoivUCHyERNoibWlZCINTIyzyCLxdofRirg" alt="Meera Nair" class="w-16 h-16 rounded-full object-cover border-2 border-light-primary" data-stitch-original-src="f74837aad7980f25===../../images/avatar_member_meera.jpg">
+        <div>
+          <p class="font-headline text-title-md text-light-primary">Meera Nair</p>
+          <p class="font-body text-body-sm text-light-on-surface-variant">Panampilly Nagar · Kochi</p>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-1.5">
+        <label for="onb-bio" class="font-label text-label-md text-light-primary">Short bio</label>
+        <textarea id="onb-bio" rows="3" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-low px-4 py-3 text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">Product designer in Kochi. Always up for Sunday turf football, Fort Kochi photo walks, and filter coffee.</textarea>
+      </div>
+
+      <div class="flex items-center justify-between pt-4 border-t border-light-outline-variant">
+        <button type="button" onclick="nextOnb(3)" class="px-5 py-2.5 rounded-full border border-light-outline-variant text-light-primary font-label text-label-lg">Back</button>
+        <a href="../home-dashboard/HomeDashboard.html" class="px-6 py-3 rounded-full bg-electric-lime text-on-electric-lime font-label text-label-lg hover:bg-light-secondary-container">Finish &amp; Explore Kochi</a>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    function nextOnb(step) {
+      [1, 2, 3, 4].forEach(n => {
+        document.getElementById(`onb-${n}`).hidden = n !== step;
+      });
+      document.getElementById('onb-step-label').textContent = `Step ${step} of 4`;
+    }
+
+    function toggleInterest(btn) {
+      const active = btn.classList.contains('bg-light-primary');
+      btn.className = active
+        ? 'int-pill px-4 py-2.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md'
+        : 'int-pill px-4 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md';
+    }
+  </script>
+
+
+
+</body></html>

@@ -1,0 +1,444 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Krewtide — Your next adventure starts with people</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ef306879c5ff1603===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'electric-lime': '#B8F226',
+        'on-electric-lime': '#141F00',
+        'electric-lime-soft': '#ECFAC2',
+        'on-electric-lime-soft': '#253500',
+        'category-orange': '#F26B3A',
+        'on-category-orange': '#2D2D2D',
+        'category-orange-soft': '#FFEDE8',
+        'on-category-orange-soft': '#832700',
+        'success': '#1B6E3A',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'light-primary': '#0F1C36',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#24304B',
+        'light-on-primary-container': '#EDF0FF',
+        'light-secondary': '#4B6700',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D7FF82',
+        'light-on-secondary-container': '#253500',
+        'light-tertiary': '#A93705',
+        'light-on-tertiary': '#FFFFFF',
+        'light-background': '#FAF8F4',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FAF8F4',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3EF',
+        'light-surface-container': '#EFEEEA',
+        'light-surface-container-high': '#EAE8E4',
+        'light-surface-container-highest': '#E4E2DE',
+        'light-on-surface-variant': '#45464D',
+        'light-outline': '#75777E',
+        'light-outline-variant': '#C5C6CE',
+        'dark-primary': '#BAC6E8',
+        'dark-on-primary': '#0E1B35',
+        'dark-primary-container': '#24304B',
+        'dark-on-primary-container': '#D9E2FF',
+        'dark-secondary': '#C1FB31',
+        'dark-on-secondary': '#141F00',
+        'dark-secondary-container': '#384E00',
+        'dark-on-secondary-container': '#D7FF82',
+        'dark-tertiary': '#FF8B63',
+        'dark-on-tertiary': '#390C00',
+        'dark-background': '#131412',
+        'dark-on-background': '#E4E2DE',
+        'dark-surface': '#131412',
+        'dark-on-surface': '#E4E2DE',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#343532',
+        'dark-on-surface-variant': '#C5C6CE',
+        'dark-outline': '#8F9098',
+        'dark-outline-variant': '#45464D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Sans"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Mulish"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-screen flex flex-col">
+
+  <!-- Top Marketing Header -->
+  <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-3 sm:gap-6">
+      <a href="LandingPage.html" class="flex items-center gap-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-md shrink-0">
+        <span class="w-8 h-8 sm:w-9 sm:h-9 rounded-md bg-light-primary text-electric-lime flex items-center justify-center font-display text-title-md sm:text-title-lg">K</span>
+        <span class="font-display text-title-lg sm:text-headline-sm text-light-primary tracking-tight">KREWTIDE</span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-8">
+        <a href="../explore-activities/ExploreActivities.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Explore</a>
+        <a href="#categories" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Categories</a>
+        <a href="#how-it-works" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">How it works</a>
+        <a href="../home-dashboard/HomeDashboard.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Member Home</a>
+      </nav>
+
+      <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+        <a href="../onboarding/Onboarding.html" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change shrink-0">
+          <span data-design-text-token="label-lg">Sign Up</span>
+        </a>
+        <a href="../explore-activities/ExploreActivities.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-full bg-electric-lime text-on-electric-lime font-label text-label-lg hover:bg-light-secondary-container transition-colors duration-state-change shrink-0">
+          <span data-design-text-token="label-lg">Explore</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero Section -->
+    <section class="max-w-7xl mx-auto px-6 lg:px-8 pt-12 pb-16 lg:pt-16 lg:pb-20">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <div class="lg:col-span-6 flex flex-col gap-6">
+          <div class="inline-flex items-center gap-2 self-start px-3.5 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant">
+            <span class="material-symbols-outlined text-light-tertiary text-title-md" aria-hidden="true">location_on</span>
+            <span class="font-label text-label-md text-light-primary">Now live in Kochi &amp; Ernakulam</span>
+          </div>
+
+          <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-light-primary text-balance">
+            Your next adventure starts with people.
+          </h1>
+
+          <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+            Find your crew for Sunday turf football, Athirappilly bike rides, Fort Kochi photo walks, or late-evening filter coffee. Real plans, verified hosts, zero awkwardness.
+          </p>
+
+          <!-- Search Activities Bar -->
+          <form action="../explore-activities/ExploreActivities.html" method="get" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="flex items-center gap-2 p-1.5 pl-5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant focus-within:border-light-primary max-w-xl">
+            <span class="material-symbols-outlined text-light-on-surface-variant text-title-lg" aria-hidden="true">search</span>
+            <input type="search" name="q" aria-label="Search activities in Kochi" placeholder="Try &#39;football games this weekend&#39; or &#39;trekking&#39;..." class="flex-1 border-0 bg-transparent text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0 p-0">
+            <button type="submit" class="px-5 sm:px-6 py-2.5 sm:py-3 rounded-full bg-electric-lime text-on-electric-lime font-label text-label-lg hover:bg-light-secondary-container transition-colors duration-state-change shrink-0">
+              <span data-design-text-token="label-lg">Find Crew</span>
+            </button>
+          </form>
+
+          <div class="flex flex-wrap items-center gap-6 pt-2">
+            <a href="../explore-activities/ExploreActivities.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Explore Activities</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+            <div class="flex items-center gap-3">
+              <div class="flex -space-x-2">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC4tx3UOdPrUksw9cbnlQd0Tv2rf9UvLOcDsXV6EWwk49CFR7wfs7cYmhRbWeJiDESsoFHksfrBZ1sD3WhBRZLBRsaB_pZs3wu4r9WWCOZDF_Lw3DFqDQ6pqo2EbayDN_nXJbUW0QjuZWC-0XcExXiQbogA8LROW0Sx2b2F-2-P7vZNbP1bFomGW4jwnnicEaZ94VGV5wyVFfr5Hg1rD_rqt4K2WkbnWXEyvN6pBYRQKEvzhcJvPa6y4ks" alt="Arjun Menon" class="w-9 h-9 rounded-full object-cover border-2 border-light-surface" data-stitch-original-src="32d2ce397a4ede3e===../../images/avatar_host_arjun.jpg">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBXJytDFb5OYZebvyoSZz4ZV1MfctMbAn8uSbKqn0Ptv3q7zUIFa9ghtV7Ljv3SH87Z3sLUE_7BPJ8ffLfCv7xHJ42N3xUM08HNGdkqLGcV_muscaaKwnRfxUKiQAx3pk8kCn8yfEa7TdZY-SgC3X5TWHwDU0mPUbfCnVYzAZaRSRHeTuVPOmC1jbyJi9a0SXM-4ydFC4B4kaw1XXUQL9SrabdGmoivUCHyERNoibWlZCINTIyzyCLxdofRirg" alt="Meera Nair" class="w-9 h-9 rounded-full object-cover border-2 border-light-surface" data-stitch-original-src="f74837aad7980f25===../../images/avatar_member_meera.jpg">
+                <div class="w-9 h-9 rounded-full bg-light-primary text-light-on-primary border-2 border-light-surface flex items-center justify-center font-label text-label-md">RK</div>
+              </div>
+              <span class="font-body text-body-sm text-light-on-surface-variant"><strong class="text-light-primary font-semibold tabular-nums">1,420+</strong> active crew members in Kochi</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <div class="relative rounded-xl overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9ViPTdFmzEWY1VZFWCZ_YgiQygXm1odMg7nr4yuPy6t3D-DRJWl6Jv-D1pQ4tT82Qif2-jCIiA7GeNRr3HQ4jWsCf5izqWhMtgUW5cuEuvVodgppbOvWx_W6EPYX5aCY02gUDjwCc42SrizXLWZQlFpzgaueQJJ-7d_Ix2u1KQ1pU59wflihvJcmXlBn42gq906hZvBGzEfy1fZfYgbgknRuc1eRE79phdm7bNWz0L30oBaNop8o3" alt="Krewtide members laughing together after an outdoor activity in Kochi" class="w-full aspect-[16/10] object-cover" data-stitch-original-src="591331763caf9023===../../images/hero_kochi_crew.jpg">
+            <div class="p-5 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-4">
+              <div>
+                <p class="font-label text-label-md text-light-tertiary">Happening This Weekend</p>
+                <p class="font-headline text-title-md text-light-primary">28 open activities across Ernakulam</p>
+              </div>
+              <a href="../activity-details/ActivityDetails.html" class="px-4 py-2 rounded-full bg-electric-lime-soft text-on-electric-lime-soft font-label text-label-md hover:bg-electric-lime transition-colors duration-state-change shrink-0">
+                View Featured
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Explore Categories -->
+    <section id="categories" class="bg-light-surface-container-low border-y border-light-outline-variant py-14">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col gap-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary">Explore by category</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-1">Pick what you feel like doing and meet people heading the same way.</p>
+          </div>
+          <a href="../explore-activities/ExploreActivities.html" class="font-label text-label-lg text-light-primary hover:underline inline-flex items-center gap-1">
+            <span>View all categories</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 items-stretch">
+          <a href="../explore-activities/ExploreActivities.html?cat=sports" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-5 flex flex-col gap-3 hover:border-light-primary transition-colors duration-state-change">
+            <span class="w-10 h-10 rounded-md bg-category-orange-soft text-on-category-orange-soft flex items-center justify-center">
+              <span class="material-symbols-outlined" aria-hidden="true">sports_soccer</span>
+            </span>
+            <div>
+              <h3 class="font-headline text-title-md text-light-primary">Sports</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5">Football, badminton, cricket</p>
+            </div>
+          </a>
+
+          <a href="../explore-activities/ExploreActivities.html?cat=outdoor" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-5 flex flex-col gap-3 hover:border-light-primary transition-colors duration-state-change">
+            <span class="w-10 h-10 rounded-md bg-category-orange-soft text-on-category-orange-soft flex items-center justify-center">
+              <span class="material-symbols-outlined" aria-hidden="true">hiking</span>
+            </span>
+            <div>
+              <h3 class="font-headline text-title-md text-light-primary">Outdoor</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5">Treks, cycling, road trips</p>
+            </div>
+          </a>
+
+          <a href="../explore-activities/ExploreActivities.html?cat=events" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-5 flex flex-col gap-3 hover:border-light-primary transition-colors duration-state-change">
+            <span class="w-10 h-10 rounded-md bg-category-orange-soft text-on-category-orange-soft flex items-center justify-center">
+              <span class="material-symbols-outlined" aria-hidden="true">confirmation_number</span>
+            </span>
+            <div>
+              <h3 class="font-headline text-title-md text-light-primary">Events</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5">Concerts, biennale, shows</p>
+            </div>
+          </a>
+
+          <a href="../explore-activities/ExploreActivities.html?cat=social" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-5 flex flex-col gap-3 hover:border-light-primary transition-colors duration-state-change">
+            <span class="w-10 h-10 rounded-md bg-category-orange-soft text-on-category-orange-soft flex items-center justify-center">
+              <span class="material-symbols-outlined" aria-hidden="true">local_cafe</span>
+            </span>
+            <div>
+              <h3 class="font-headline text-title-md text-light-primary">Social</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5">Coffee, movies, food walks</p>
+            </div>
+          </a>
+
+          <a href="../explore-activities/ExploreActivities.html?cat=fitness" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-5 flex flex-col gap-3 hover:border-light-primary transition-colors duration-state-change">
+            <span class="w-10 h-10 rounded-md bg-category-orange-soft text-on-category-orange-soft flex items-center justify-center">
+              <span class="material-symbols-outlined" aria-hidden="true">directions_run</span>
+            </span>
+            <div>
+              <h3 class="font-headline text-title-md text-light-primary">Fitness</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5">Marine Drive runs, gym</p>
+            </div>
+          </a>
+
+          <a href="../explore-activities/ExploreActivities.html?cat=learning" class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-5 flex flex-col gap-3 hover:border-light-primary transition-colors duration-state-change">
+            <span class="w-10 h-10 rounded-md bg-category-orange-soft text-on-category-orange-soft flex items-center justify-center">
+              <span class="material-symbols-outlined" aria-hidden="true">photo_camera</span>
+            </span>
+            <div>
+              <h3 class="font-headline text-title-md text-light-primary">Learning</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5">Photo walks, code clubs</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Nearby Activities -->
+    <section class="max-w-7xl mx-auto px-6 lg:px-8 py-16 flex flex-col gap-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary">Featured nearby in Kochi</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant mt-1">Verified hosts, clear group sizes, and open slots ready to join.</p>
+        </div>
+        <a href="../explore-activities/ExploreActivities.html" class="px-5 py-2.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change self-start">
+          Browse All Activities
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+        <!-- Card 1 -->
+        <a href="../activity-details/ActivityDetails.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col transition-colors duration-state-change hover:border-light-primary">
+          <div class="relative aspect-[16/10] bg-light-surface-container overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAaSfYLLZmLdcGC15_jKjlibKOyiFUht37chA1rM5PajagR_aqT8fJzo3JI0f52EAi6ML0LW21DoZF7V90opX1yq2k0-wU1_wsFy6J5PcbnOTlIl-ODYcHVL8jJYIQVr0YK5W-y0JJPUsXCFO_f2GLBCuIhzNkkPfRmmaaUXzM4tbhU0zlg6NKFDNjqO_MTGrOKzPnWkKSDYKes7m7Who6-RQlJtWRWu8bfs3o_uCORF5pFaYC3_-Y24rHGaJpcRrQ" alt="7v7 turf football match in Kakkanad" class="w-full h-full object-cover" data-stitch-original-src="7d0664d95149be73===../../images/activity_turf_football.jpg">
+            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-category-orange-soft text-on-category-orange-soft font-label text-label-md">Sports</span>
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-light-primary text-light-on-primary font-mono text-mono-md tabular-nums">₹220</span>
+          </div>
+          <div class="p-5 flex flex-col gap-3 flex-1 justify-between">
+            <header class="flex flex-col gap-1">
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary group-hover:underline">Sunday Morning Turf 7v7</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Kakkanad Sports Arena · Sun, 21 Dec · 6:30 AM</p>
+            </header>
+            <div class="flex items-center justify-between pt-3 border-t border-light-outline-variant">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">11 / 14 crew joined</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">3 slots left</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 2 -->
+        <a href="../activity-details/ActivityDetails.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col transition-colors duration-state-change hover:border-light-primary">
+          <div class="relative aspect-[16/10] bg-light-surface-container overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBIfUaN-tjug-qjWXuKCgolBi-SZsomICtTVf9jkqlFH2E1VyyZzlH3uqX3jx9cXdkw5UmY_J6oP6DRG3qEHEXdTwTvru8hZut2IZ8hSz6-yEaii-vrW-2H62fc4AlWv1QhKtSG6zsZ7Hj0bYJADoiNK-6ky4Vb8mOXZF53EDeVKYiID_IbnbBXvzFsNZPFifyn8jvLj5I3ufjmOcXldA2-9miQNGJ6LFMLGbSKSCHz0DGVsURYzPscpIKun1P2gYn2XmXl" alt="Sunrise cycling group heading to Athirappilly" class="w-full h-full object-cover" data-stitch-original-src="e0e7f03073f36d4b===../../images/activity_athirappilly_ride.jpg">
+            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-category-orange-soft text-on-category-orange-soft font-label text-label-md">Outdoor</span>
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-light-primary text-light-on-primary font-mono text-mono-md tabular-nums">Free</span>
+          </div>
+          <div class="p-5 flex flex-col gap-3 flex-1 justify-between">
+            <header class="flex flex-col gap-1">
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary group-hover:underline">Athirappilly Sunrise Ride</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Edappally Toll · Sat, 20 Dec · 5:30 AM</p>
+            </header>
+            <div class="flex items-center justify-between pt-3 border-t border-light-outline-variant">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">6 / 10 crew joined</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">4 slots left</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Card 3 -->
+        <a href="../activity-details/ActivityDetails.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col transition-colors duration-state-change hover:border-light-primary">
+          <div class="relative aspect-[16/10] bg-light-surface-container overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBG76vQ1ZfkfdGh-QSQW-3mwT87BbjJ1U1Rh1yRnNYhOfsZ986Anc9PlG4DNhct4Ln4cE2QNQuEaT4YQcmawlC3YiLErVeF0GHWgqjuoM5xwQVMu_t0NxUcpMo9eL8NopzdjCEO1TyBI_l4mVruW4KEpwpQ5_DmMz6fiS62scjW4YVsX5WVYhcGLsL8GNFLuhWFxQ1_7HH_3VPi2OpgOzmQIKkM733UtijKagq4JUL_KhBT4cm_YKgDxPjQVEVAWC8VYA" alt="Fort Kochi heritage photo walk" class="w-full h-full object-cover" data-stitch-original-src="48a4043db0077219===../../images/activity_fort_kochi_walk.jpg">
+            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-category-orange-soft text-on-category-orange-soft font-label text-label-md">Learning</span>
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-light-primary text-light-on-primary font-mono text-mono-md tabular-nums">Free</span>
+          </div>
+          <div class="p-5 flex flex-col gap-3 flex-1 justify-between">
+            <header class="flex flex-col gap-1">
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary group-hover:underline">Fort Kochi Golden Hour Walk</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Vasco da Gama Sq · Sun, 21 Dec · 4:45 PM</p>
+            </header>
+            <div class="flex items-center justify-between pt-3 border-t border-light-outline-variant">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">8 / 12 crew joined</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">4 slots left</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="bg-light-primary text-light-on-primary py-16">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col gap-10">
+        <div class="max-w-xl">
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-primary">From idea to real-world crew in minutes</h2>
+          <p class="font-body text-body-md text-light-on-primary-container mt-2">Built for trust and real participation, not endless scrolling.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="rounded-lg bg-light-primary-container p-6 flex flex-col gap-3">
+            <span class="material-symbols-outlined text-electric-lime text-headline-md" aria-hidden="true">explore</span>
+            <h3 class="font-headline text-title-lg text-light-on-primary">Discover nearby plans</h3>
+            <p class="font-body text-body-md text-light-on-primary-container">Filter by sport, distance, time, or cost around Kochi, or search naturally for what you want to do.</p>
+          </div>
+          <div class="rounded-lg bg-light-primary-container p-6 flex flex-col gap-3">
+            <span class="material-symbols-outlined text-electric-lime text-headline-md" aria-hidden="true">verified_user</span>
+            <h3 class="font-headline text-title-lg text-light-on-primary">Request to join a crew</h3>
+            <p class="font-body text-body-md text-light-on-primary-container">Verified hosts review requests so every group stays balanced, welcoming, and safe.</p>
+          </div>
+          <div class="rounded-lg bg-light-primary-container p-6 flex flex-col gap-3">
+            <span class="material-symbols-outlined text-electric-lime text-headline-md" aria-hidden="true">forum</span>
+            <h3 class="font-headline text-title-lg text-light-on-primary">Coordinate and show up</h3>
+            <p class="font-body text-body-md text-light-on-primary-container">Once approved, unlock the group chat to confirm meeting points, gear, and split turf costs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="max-w-7xl mx-auto px-6 lg:px-8 py-16">
+      <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-8 lg:p-12 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+        <div class="max-w-xl">
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-md text-light-primary">Have a plan this weekend?</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant mt-2">Post your activity in under a minute and let nearby people in Kochi join your crew.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-4">
+          <a href="../home-dashboard/HomeDashboard.html" class="px-6 py-3 rounded-full bg-electric-lime text-on-electric-lime font-label text-label-lg hover:bg-light-secondary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Open Member Home</span>
+          </a>
+          <a href="../explore-activities/ExploreActivities.html" class="px-6 py-3 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Explore Activities</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-light-outline-variant bg-light-surface-container-low py-10">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+      <div class="flex items-center gap-2.5">
+        <span class="w-7 h-7 rounded-sm bg-light-primary text-electric-lime flex items-center justify-center font-display text-label-lg">K</span>
+        <span class="font-headline text-title-md text-light-primary">KREWTIDE</span>
+        <span class="font-body text-body-sm text-light-on-surface-variant">· Find your crew. Make it happen.</span>
+      </div>
+      <p class="font-body text-body-sm text-light-on-surface-variant">Kochi · Ernakulam · Community Activity Platform</p>
+    </div>
+  </footer>
+
+
+
+</body></html>
